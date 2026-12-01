@@ -1,0 +1,24 @@
+# Passwords and local settings
+.env
+.env.*
+.vscode/
+
+# Python environment and loader (the repository is SQL only)
+.venv/
+__pycache__/
+scripts/load_wind_data.py
+
+# Power BI (no dashboard in this repository)
+powerbi/
+sql/analysis/13_powerbi_views.sql
+
+# Personal notes
+analysis_guide_q1_q4.md
+analysis_guide_q5.md
+
+# Old version of step 09, replaced by 09_q5_load_wind_tables.sql
+sql/analysis/09_q5_create_wind_tables.sql
+
+# Original downloads (the repository uses the CSV files directly inside data/)
+data/q5_wind/
+data/q5_crosscheck/
